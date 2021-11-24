@@ -17,4 +17,4 @@ Below are breakdown of the components, codes with their objectives making up our
 
 4. **Temps:** contains all unfinished or running packages that are existing on a runtime or session until fully rendered and completed, it can serve as a fail-safe location for unity project.
 
-5. **User Settings:** Contains all settings that relates to RBAC: Role-Based Access Control to handle access level for users created with their privileges as maybe appropriate.
+5. **UserSettings:** Contains all settings that relates to RBAC: Role-Based Access Control to handle access level for users created with their privileges as maybe appropriate.
