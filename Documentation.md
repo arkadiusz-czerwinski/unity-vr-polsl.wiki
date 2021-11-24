@@ -14,3 +14,5 @@ Below are breakdown of the components, codes with their objectives making up our
 3. **Logs:** Contains logs of all activity carried out during the development and execution of the game to help with snapshots, events and recovery and restore point objectives as well image.
 
 4. **Packages:** contains all compiled and finished codes packaged to become executable e.g. shooting, scenario and scenery implementation packaged together
+
+4. **Temps:**
