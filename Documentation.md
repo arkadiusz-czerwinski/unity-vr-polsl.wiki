@@ -9,9 +9,10 @@ Below are breakdown of the components, codes with their objectives making up our
 Percentages of Programming Languages used: **(a.) C# - 77.8% (b) GLSL (Khronos high-level shading languages) - 19.7% (c) C++ - 2.5%**
 
 **Folders:**
-1. **Asset:** Contains all relevant asset objects required for the game e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds
+1. **Asset:** Contains all relevant asset objects required for the game; The contents of our Project window
+ in the Editor correspond directly to the contents of the Assets folder, if we wish to use API functions, it is assumed that everything is located in our project Assets folder, and so it is obligatory to be mentioned explicitly. Though, in some functions we do need to have the Assets folder included as part of a pathname. Asset Folder use case: e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds
 
-2. **Library:** Contains all dependency objects required for the game to function properly e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds (it work hand-in-hand with Asset Folder in 1 above)
+2. **Library:** Contains all dependency objects required for the game to function properly and it is the default location our project is installed into; library use case: e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds (it work hand-in-hand with Asset Folder in 1 above)
 
 3. **Logs:** Contains logs of all activity carried out during the development and execution of the game to help with snapshots, events and recovery and restore point objectives as well image.
 
