@@ -6,6 +6,8 @@ Note: This Page will be used to provide Documentation on the progress of Work do
 
 Below are breakdown of the components, codes with their objectives making up our entire Game:
 
+Percentages of Programming Languages used: **(a.) C# - 77.8% (b) GLSL - 19.7% (c) C++ - 2.5%**
+
 **Folders:**
 1. **Asset:** Contains all relevant asset objects required for the game e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds
 
@@ -18,3 +20,16 @@ Below are breakdown of the components, codes with their objectives making up our
 4. **Temps:** contains all unfinished or running packages that are existing on a runtime or session until fully rendered and completed, it can serve as a fail-safe location for unity project.
 
 5. **UserSettings:** Contains all settings that relates to RBAC: Role-Based Access Control to handle access level for users created with their privileges as maybe appropriate.
+
+Executable Objects
+6. **Assembly-CSharp-Editor.csproj:** This is an Assembly program object written in C Sharp which is the to serve editing purpose e.g shooting, scenario and scenery implementation package.
+
+7.**Assembly-CSharp.csproj:** This is an Assembly program object written in C Sharp which is the to handle the following: shooting, scenario and scenery implementation package. (
+
+8.**AssistantCoreSDKEditor.csproj:** This is an assistant component responsible for editing the C Sharp Software Development Kit (SDK) to handle the following: shooting, scenario and scenery implementation package.
+
+9. AssistantCoreSDKRuntime.csproj:  This is an assistant component responsible for runtime of the C Sharp Software Development Kit (SDK) to handle the following: shooting, scenario and scenery implementation package.
+
+10. ControllerSample.csproj: This object is a controller sample in C Sharp that is used to adapt a cusomizable controller for this unity game project e.g. shooting, scenario and scenery implementation package.
+
+11.
