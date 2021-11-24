@@ -57,6 +57,8 @@ Executable Objects
 23. Oculus.VR.Editor.csproj: Virtual Reality editing is a newer way of creating a video masterpiece,but it is still just video footage in a timeline and in generic default form. But editing our video footage to be equirectangular was possible using the VR editor, which provide us the ability to slice, trim, color our footage in a very similar way to normal footage. e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds. 
 
 
-24. Oculus.VR.Scripts.Editor.csproj: Oculus Script development can be done on Script Gizmo, and the tools is used extensively to build a mini game. However, its editor allow the possibility of editing the Oculus script editing as approppriate
+24. Oculus.VR.Scripts.Editor.csproj: Oculus Script development can be done on Script Gizmo, and the tools is used extensively to build a mini game. However, its editor allow the possibility of editing the Oculus script editing as approppriate. e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds. 
 
-25. Oculus.VR.csproj: This is the main Virtual Reality C Sharp environment that allows the programming, customization and customization of the VR headset (Rift, Quest etc) to give the real immersive virtual Reality environame
+25. Oculus.VR.csproj: This is the main Virtual Reality C Sharp environment that allows the programming, customization and customization of the VR headset (Rift, Quest etc) to give the real immersive virtual Reality environment. e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds. 
+
+25. README.md: The oculus project README file contains information about other files in this project's directory and archive of our Oculus software prepared in a simple plain text file called READ.ME for the purpose of initial commit.
