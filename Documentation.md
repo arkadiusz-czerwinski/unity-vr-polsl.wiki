@@ -63,4 +63,6 @@ Executable Objects
 
 25. **README.md:** The oculus project README file contains information about other files in this project's directory and archive of our Oculus software prepared in a simple plain text file called READ.ME for the purpose of initial commit.
 
-26. VR_AVRS_PROJECT.sln: This is the main application solution that is executable to see how the game really function with its sln extension, implying a solution, which can be better explained as a structure file used for the organization of this Oculus projects in Microsoft Visual Studio. e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds. 
+26. **VR_AVRS_PROJECT.sln:** This is the main application solution that is executable to see how the game really function with its sln extension, implying a solution, which can be better explained as a structure file used for the organization of this Oculus projects in Microsoft Visual Studio. e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds. 
+
+27. VoiceSDK.Editor.csproj: This component provide the additonal capability to make our oculus game more fun with possibility of having a chat function with other players. Previous games versions have including voice chat services for years but Unity seems limited with options. hence, we implemented our voice SDK through Agora Voice SDK for Unity selected from Unity Asset Store. It makes provisioning or a  game sample app to go live is now easier and faster, taking less than 10 minutes if all dependencies are in place adequately.
