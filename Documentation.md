@@ -42,4 +42,8 @@ Executable Objects
 
 16. Oculus.AudioManager.csproj: This is the proprietary Facebook Oculus main Audio Manager components responsible for audio implementation in the C Sharp project e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds.
 
-17.
+17. Oculus.LipSync.Editor.csproj: This is the Oculus LipSync Editor that provided our developer team the extensive tools to edit as appropriate the ability to build engaging social experiences in virtual reality with in-game avatars that feel make it look alive e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds. 
+
+18. Oculus.LipSync.csproj: This is the Main Oculus LipSync that provided our developer team the extensive tools to  build engaging social experiences in virtual reality with in-game avatars that feel make it look alive e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds. 
+
+19.
