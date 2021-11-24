@@ -6,7 +6,7 @@ Note: This Page will be used to provide Documentation on the progress of Work do
 
 Below are breakdown of the components, codes with their objectives making up our entire Game:
 
-Percentages of Programming Languages used: **(a.) C# - 77.8% (b) GLSL - 19.7% (c) C++ - 2.5%**
+Percentages of Programming Languages used: **(a.) C# - 77.8% (b) GLSL (Khronos high-level shading languages) - 19.7% (c) C++ - 2.5%**
 
 **Folders:**
 1. **Asset:** Contains all relevant asset objects required for the game e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds
