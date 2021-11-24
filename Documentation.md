@@ -38,12 +38,12 @@ Executable Objects
 
 14. **Oculus.AudioManager.Audio.Editor.csproj:** This is the proprietary Facebook Oculus Audio Manager Editor components responsible for audio adjustment, enhancement and editing in the C Sharp project e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds.
 
-15. Oculus.AudioManager.Utils.Editor.csproj: This is the proprietary Facebook Oculus Audio Manager Utility Editor components responsible for audio adjustment, enhancement and editing in the C Sharp project e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds.
+15. **Oculus.AudioManager.Utils.Editor.csproj:** This is the proprietary Facebook Oculus Audio Manager Utility Editor components responsible for audio adjustment, enhancement and editing in the C Sharp project e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds.
 
-16. Oculus.AudioManager.csproj: This is the proprietary Facebook Oculus main Audio Manager components responsible for audio implementation in the C Sharp project e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds.
+16. **Oculus.AudioManager.csproj:** This is the proprietary Facebook Oculus main Audio Manager components responsible for audio implementation in the C Sharp project e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds.
 
-17. Oculus.LipSync.Editor.csproj: This is the Oculus LipSync Editor that provided our developer team the extensive tools to edit as appropriate the ability to build engaging social experiences in virtual reality with in-game avatars that feel make it look alive e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds. 
+17. **Oculus.LipSync.Editor.csproj:** This is the Oculus LipSync Editor that provided our developer team the extensive tools to edit as appropriate the ability to build engaging social experiences in virtual reality with in-game avatars that feel make it look alive e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds. 
 
-18. Oculus.LipSync.csproj: This is the Main Oculus LipSync that provided our developer team the extensive tools to  build engaging social experiences in virtual reality with in-game avatars that feel make it look alive e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds. 
+18. **Oculus.LipSync.csproj:** This is the Main Oculus LipSync that provided our developer team the extensive tools to  build engaging social experiences in virtual reality with in-game avatars that feel make it look alive e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds. 
 
 19.
