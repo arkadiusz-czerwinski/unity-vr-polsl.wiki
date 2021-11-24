@@ -62,3 +62,5 @@ Executable Objects
 25. **Oculus.VR.csproj:** This is the main Virtual Reality C Sharp environment that allows the programming, customization and customization of the VR headset (Rift, Quest etc) to give the real immersive virtual Reality environment. e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds. 
 
 25. **README.md:** The oculus project README file contains information about other files in this project's directory and archive of our Oculus software prepared in a simple plain text file called READ.ME for the purpose of initial commit.
+
+26. VR_AVRS_PROJECT.sln: This is the main application solution that is executable to see how the game really function with its sln extension, implying a solution, which can be better explained as a structure file used for the organization of this Oculus projects in Microsoft Visual Studio. e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds. 
