@@ -1,35 +1,35 @@
-**Welcome to the unity-vr-polsl Documentation Page!**
+> **Welcome to the unity-vr-polsl Documentation Page!**
 
-Note: This Page will be used to provide Documentation on the progress of Work done so far from the Last Presentation by **Facebook Oculus Group** for **Augmented and Virtual Reality System Course (AaVRS Course)**
+> Note: This Page will be used to provide Documentation on the progress of Work done so far from the Last Presentation by **Facebook Oculus Group** for **Augmented and Virtual Reality System Course (AaVRS Course)**
 
-**This Document will provide details relating to the Game development carried out in a procedural and step wise manner.**
+> **This Document will provide details relating to the Game development carried out in a procedural and step wise manner.**
 
-Below are breakdown of the components, codes with their objectives making up our entire Game:
+> Below are breakdown of the components, codes with their objectives making up our entire Game:
 
-Percentages of Programming Languages used: **(a.) C# - 77.8% (b) GLSL - 19.7% (c) C++ - 2.5%**
+> Percentages of Programming Languages used: **(a.) C# - 77.8% (b) GLSL - 19.7% (c) C++ - 2.5%**
 
-**Folders:**
-1. **Asset:** Contains all relevant asset objects required for the game e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds
+> **Folders:**
+> 1. **Asset:** Contains all relevant asset objects required for the game e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds
 
-2. **Library:** Contains all dependency objects required for the game to function properly e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds (it work hand-in-hand with Asset Folder in 1 above)
+> 2. **Library:** Contains all dependency objects required for the game to function properly e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds (it work hand-in-hand with Asset Folder in 1 above)
 
-3. **Logs:** Contains logs of all activity carried out during the development and execution of the game to help with snapshots, events and recovery and restore point objectives as well image.
+> 3. **Logs:** Contains logs of all activity carried out during the development and execution of the game to help with snapshots, events and recovery and restore point objectives as well image.
 
-4. **Packages:** contains all compiled and finished codes packaged to become executable e.g. shooting, scenario and scenery implementation packaged together
+> 4. **Packages:** contains all compiled and finished codes packaged to become executable e.g. shooting, scenario and scenery implementation packaged together
 
-4. **Temps:** contains all unfinished or running packages that are existing on a runtime or session until fully rendered and completed, it can serve as a fail-safe location for unity project.
+> 4. **Temps:** contains all unfinished or running packages that are existing on a runtime or session until fully rendered and completed, it can serve as a fail-safe location for unity project.
 
-5. **UserSettings:** Contains all settings that relates to RBAC: Role-Based Access Control to handle access level for users created with their privileges as maybe appropriate.
+> 5. **UserSettings:** Contains all settings that relates to RBAC: Role-Based Access Control to handle access level for users created with their privileges as maybe appropriate.
 
-Executable Objects
-6. **Assembly-CSharp-Editor.csproj:** This is an Assembly program object written in C Sharp which is the to serve editing purpose e.g shooting, scenario and scenery implementation package.
+> Executable Objects
+> 6. **Assembly-CSharp-Editor.csproj:** This is an Assembly program object written in C Sharp which is the to serve editing purpose e.g shooting, scenario and scenery implementation package.
 
-7.**Assembly-CSharp.csproj:** This is an Assembly program object written in C Sharp which is the to handle the following: shooting, scenario and scenery implementation package. (
+> 7.**Assembly-CSharp.csproj:** This is an Assembly program object written in C Sharp which is the to handle the following: shooting, scenario and scenery implementation package. (
 
-8.**AssistantCoreSDKEditor.csproj:** This is an assistant component responsible for editing the C Sharp Software Development Kit (SDK) to handle the following: shooting, scenario and scenery implementation package.
+> 8.**AssistantCoreSDKEditor.csproj:** This is an assistant component responsible for editing the C Sharp Software Development Kit (SDK) to handle the following: shooting, scenario and scenery implementation package.
 
-9. **AssistantCoreSDKRuntime.csproj:**  This is an assistant component responsible for runtime of the C Sharp Software Development Kit (SDK) to handle the following: shooting, scenario and scenery implementation package.
+> 9. **AssistantCoreSDKRuntime.csproj:**  This is an assistant component responsible for runtime of the C Sharp Software Development Kit (SDK) to handle the following: shooting, scenario and scenery implementation package.
 
-10. **ControllerSample.csproj:** This object is a controller sample in C Sharp that is used to adapt a cusomizable controller for this unity game project e.g. shooting, scenario and scenery implementation package.
+> 10. **ControllerSample.csproj:** This object is a controller sample in C Sharp that is used to adapt a cusomizable controller for this unity game project e.g. shooting, scenario and scenery implementation package.
 
-11. **Facebook.Wit.Editor.csproj:** This is the proprietary Facebook's component responsible for editing the C Sharp Software Development Kit (SDK) to handle the following: shooting, scenario and scenery implementation package.
+> 11. **Facebook.Wit.Editor.csproj:** This is the proprietary Facebook's component responsible for editing the C Sharp Software Development Kit (SDK) to handle the following: shooting, scenario and scenery implementation package.
