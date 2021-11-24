@@ -53,3 +53,10 @@ Executable Objects
 21. **Oculus.Spatializer.Editor.csproj:** Unity natively supports Audio Spatializers Editor for virtual reality (VR) projects editing. Audio Spatializers Editor allow the possibility of amending the way audio is transmitted from an audio source into the surrounding space. Unity natively supports Audio Spatializers Editor for virtual reality (VR) projects editing . Audio Spatializers Editor allows changing the way audio is transmitted from an audio source into the surrounding space. e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds. 
 
 22. **Oculus.Spatializer.csproj:** Unity natively supports Audio Spatializers for virtual reality (VR) projects. Audio Spatializers change the way audio is transmitted from an audio source into the surrounding space: the plugin takes the source and regulates the gains of the left and right ear contributions based on the distance and angle between the AudioListener and the AudioSource. Enabling these plugins through the Audio settings (menu: Edit > Project Settings, then select the Audio category) using the Spatializer Plugin dropdown menu. The native plugins can be used with or without VR mode enabled. e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds. 
+
+23. Oculus.VR.Editor.csproj: Virtual Reality editing is a newer way of creating a video masterpiece,but it is still just video footage in a timeline and in generic default form. But editing our video footage to be equirectangular was possible using the VR editor, which provide us the ability to slice, trim, color our footage in a very similar way to normal footage. e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds. 
+
+
+24. Oculus.VR.Scripts.Editor.csproj: Oculus Script development can be done on Script Gizmo, and the tools is used extensively to build a mini game. However, its editor allow the possibility of editing the Oculus script editing as approppriate
+
+25. Oculus.VR.csproj
