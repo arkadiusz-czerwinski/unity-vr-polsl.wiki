@@ -59,4 +59,4 @@ Executable Objects
 
 24. Oculus.VR.Scripts.Editor.csproj: Oculus Script development can be done on Script Gizmo, and the tools is used extensively to build a mini game. However, its editor allow the possibility of editing the Oculus script editing as approppriate
 
-25. Oculus.VR.csproj
+25. Oculus.VR.csproj: This is the main Virtual Reality C Sharp environment that allows the programming, customization and customization of the VR headset (Rift, Quest etc) to give the real immersive virtual Reality environame
