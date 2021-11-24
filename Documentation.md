@@ -46,4 +46,6 @@ Executable Objects
 
 18. **Oculus.LipSync.csproj:** This is the Main Oculus LipSync that provided our developer team the extensive tools to  build engaging social experiences in virtual reality with in-game avatars that feel make it look alive e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds. 
 
-19.
+19. Oculus.Platform.Editor.csproj: This is Facebook Oculus's Platform Editor that provide the editing platform environment to deploy unity and make editing as appropriate  e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds. 
+
+20. Oculus.Platform.csproj: This is Facebook Oculus's Platform that provide the editing platform environment to deploy unity and make editing as appropriate  e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds. 
