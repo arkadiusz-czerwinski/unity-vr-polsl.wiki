@@ -32,4 +32,4 @@ Executable Objects
 
 10. ControllerSample.csproj: This object is a controller sample in C Sharp that is used to adapt a cusomizable controller for this unity game project e.g. shooting, scenario and scenery implementation package.
 
-11.
+11. Facebook.Wit.Editor.csproj: This is the proprietary Facebook's component responsible for editing the C Sharp Software Development Kit (SDK) to handle the following: shooting, scenario and scenery implementation package.
