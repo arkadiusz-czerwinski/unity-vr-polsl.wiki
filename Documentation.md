@@ -15,4 +15,6 @@ Below are breakdown of the components, codes with their objectives making up our
 
 4. **Packages:** contains all compiled and finished codes packaged to become executable e.g. shooting, scenario and scenery implementation packaged together
 
-4. **Temps:**
+4. **Temps:** contains all unfinished or running packages that are existing on a runtime or session until fully rendered and completed, it can serve as a fail-safe location for unity project.
+
+5. **User Settings:** Contains all settings that relates to RBAC: Role-Based Access Control to handle access level for users created with their privileges as maybe appropriate.
