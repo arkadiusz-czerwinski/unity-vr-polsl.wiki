@@ -36,4 +36,10 @@ Executable Objects
 
 13. **Facebook.WitAI.csproj:** This is the proprietary Facebook's Wit project component responsible for Artificial Intelligence functionality and implementation in the C Sharp project to handle the following: shooting, scenario and scenery implementation package. e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds.
 
-14. Oculus.AudioManager.Audio.Editor.csproj: This is the proprietary Facebook Oculus Audio Manager component responsible for audio adjustment, enhancement and implementation in the C Sharp project to handle the following: shooting, scenario and scenery implementation package. e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds.
+14. **Oculus.AudioManager.Audio.Editor.csproj:** This is the proprietary Facebook Oculus Audio Manager Editor components responsible for audio adjustment, enhancement and editing in the C Sharp project e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds.
+
+15. Oculus.AudioManager.Utils.Editor.csproj: This is the proprietary Facebook Oculus Audio Manager Utility Editor components responsible for audio adjustment, enhancement and editing in the C Sharp project e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds.
+
+16. Oculus.AudioManager.csproj: This is the proprietary Facebook Oculus main Audio Manager components responsible for audio implementation in the C Sharp project e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds.
+
+17.
