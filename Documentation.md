@@ -32,11 +32,9 @@ Percentages of Programming Languages used: **(a.) C# - 77.8% (b) GLSL (Khronos h
 
 10. **AssistantCoreSDKRuntime.csproj:**  This is an assistant component responsible for runtime capability e.g. .NET for C Sharp Software Development Kit (SDK) to handle the following: e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds.
 
-11. **ControllerSample.csproj:** This object is a controller sample in C Sharp that is used to adapt a cusomizable controller for this unity game project e.g. shooting, scenario and scenery implementation package.
+11. **ControllerSample.csproj:** This object is a controller sample in C Sharp that is used to adapt a customization controller for this unity game project, Unity CustomControllers sample scene implemented from custom controller models as a user’s hands. Oculus Avatars that has the ability to hold controllers, but we implemented trying not to use Avatars. e.g user has a pair of custom controllers that can be moved around. There are no hands, but the buttons and triggers do react when pressed. The goal of this; is to help use the prefabs and components that make custom controllers work. Sample scene was used as a starting point for our game. e.g. shooting, scenario and scenery implementation package.
 
-he Unity CustomControllers sample scene implemented from custom controller models as a user’s hands. Oculus Avatars that has the ability to hold controllers, but we implemented trying not to use Avatars. e.g user has a pair of custom controllers that can be moved around. There are no hands, but the buttons and triggers do react when pressed. The goal of this; is to help use the prefabs and components that make custom controllers work. Sample scene was used as a starting point for our game. e.g. shooting, scenario and scenery implementation package.
-
-12. **Facebook.Wit.Editor.csproj:** This is the proprietary Facebook's Wit project component responsible for editing the C Sharp project to handle the following: e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds.
+12. **Facebook.Wit.Editor.csproj:** This is the proprietary Facebook's Wit project component responsible for editing and redesigning of Avatars through C Sharp project to handle the following: e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds, Simulating Emotion and Expressions, Creating Social Presence
 
 13. **Facebook.WitAI.csproj:** This is the proprietary Facebook's Wit project component responsible for Artificial Intelligence functionality and implementation in the C Sharp project to handle the following: shooting, scenario and scenery implementation package. e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds.
 
