@@ -12,9 +12,9 @@ Percentages of Programming Languages used: **(a.) C# - 77.8% (b) GLSL (Khronos h
 1. **Asset:** Contains all relevant asset objects required for the game; The contents of our Project window
  in the Editor correspond directly to the contents of the Assets folder, if we wish to use API functions, it is assumed that everything is located in our project Assets folder, and so it is obligatory to be mentioned explicitly. Though, in some functions we do need to have the Assets folder included as part of a pathname. Asset Folder use case: e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds
 
-2. **Library:** Contains all dependency objects required for the game to function properly and it is the default location our project is installed into; library use case: e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds (it work hand-in-hand with Asset Folder in 1 above)
+2. **Library:** Contains all dependency objects required for the game to function properly and it is the default location our project is installed into; our default Library Location was used for the oculus installation and can be changed to if we have another preferred drive. Installed apps can be moved between existing locations locations, also, it is possible to add, remove or delete Library Locations to save apps and files for Oculus Rift S or Rift to different locations on our machine. Library use case: e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds (it work hand-in-hand with Asset Folder in 1 above),
 
-3. **Logs:** Contains logs of all activity carried out during the development and execution of the game to help with snapshots, events and recovery and restore point objectives as well image.
+3. **Logs:** Contains logs of all activity of Oculus S and Rift, carried out during the development and execution of the game to help with snapshots, events and recovery and restore point objectives as well image.
 
 4. **Packages:** contains all compiled and finished codes packaged to become executable e.g. shooting, scenario and scenery implementation packaged together
 
