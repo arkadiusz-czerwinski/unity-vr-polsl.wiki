@@ -24,11 +24,11 @@ Percentages of Programming Languages used: **(a.) C# - 77.8% (b) GLSL (Khronos h
 
 **Executable Objects**
 
-7. **Assembly-CSharp-Editor.csproj:** This is an Assembly program object written in C Sharp which is the to serve editing purpose e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds.
+7. **Assembly-CSharp-Editor.csproj:** This is an Assembly editing program object written in C Sharp, by default, Unity compiles almost all of our game scripts into the predefined assembly, **Assembly-CSharp.dll**. (Unity also creates a few smaller, specialized predefined assemblies.)which is to help with editing purpose e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds.
 
-8.**Assembly-CSharp.csproj:** This is an Assembly program object written in C Sharp which is the to handle the following: e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds.
+8.**Assembly-CSharp.csproj:** This is an Assembly program object written in C Sharp, which by default, Unity compiles almost our game scripts into the predefined assembly, **Assembly-CSharp.dll**. (Unity also creates a few smaller, specialized predefined assemblies.) which is the to handle the following use case: e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds.
 
-9.**AssistantCoreSDKEditor.csproj:** This is an assistant component responsible for editing the C Sharp Software Development Kit (SDK) to handle the following: e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds.
+9.**AssistantCoreSDKEditor.csproj:** This is an assistant component responsible for editing the C Sharp Software Development Kit (SDK) to handle the following; build, extend and distribute further virtual reality experiences on the Oculus platform while targeting Oculus Rift, Oculus Quest and Oculus Go: e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds.
 
 10. **AssistantCoreSDKRuntime.csproj:**  This is an assistant component responsible for runtime of the C Sharp Software Development Kit (SDK) to handle the following: e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds.
 
