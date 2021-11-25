@@ -22,7 +22,7 @@ Percentages of Programming Languages used: **(a.) C# - 77.8% (b) GLSL (Khronos h
 
 6. **UserSettings:** Contains all settings that relates to RBAC: Role-Based Access Control to handle access level for users created with their privileges as maybe appropriate.
 
-Executable Objects
+**Executable Objects**
 
 7. **Assembly-CSharp-Editor.csproj:** This is an Assembly program object written in C Sharp which is the to serve editing purpose e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds.
 
