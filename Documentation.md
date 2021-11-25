@@ -23,6 +23,7 @@ Percentages of Programming Languages used: **(a.) C# - 77.8% (b) GLSL (Khronos h
 6. **UserSettings:** Contains all settings that relates to RBAC: Role-Based Access Control to handle access level for users created with their privileges as maybe appropriate.
 
 Executable Objects
+
 7. **Assembly-CSharp-Editor.csproj:** This is an Assembly program object written in C Sharp which is the to serve editing purpose e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds.
 
 8.**Assembly-CSharp.csproj:** This is an Assembly program object written in C Sharp which is the to handle the following: e.g. Adding new hands, removing lasers, lowering speed and adjusting break sounds.
@@ -68,4 +69,4 @@ Executable Objects
 
 27. **VoiceSDK.Editor.csproj:** This component provide the additional capability to make our oculus game more fun with possibility of having a chat function with other players. Previous games versions have including voice chat services for years but Unity seems limited with options. hence, we implemented our voice SDK through Agora Voice SDK for Unity selected from Unity Asset Store. It makes provisioning or a  game sample app to go live is now easier and faster, taking less than 10 minutes if all dependencies are in place adequately.e.g. shooting, scenario and scenery implementation package.
 
-28. VoiceSDK.Runtime.csproj: This component provide the runtime capability to make our Oculus game run on the required .NET environment to make game development more fun with possibility of having a chat function with other players. Previous games versions have including voice chat services for years but Unity seems limited with options. hence, the voice SDK can alternatively be done through Agora Voice SDK with the required runtime for Unity games. e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds.
+28. **VoiceSDK.Runtime.csproj:** This component provide the runtime capability to make our Oculus game run on the required .NET environment to make game development more fun with possibility of having a chat function with other players. Previous games versions have including voice chat services for years but Unity seems limited with options. hence, the voice SDK can alternatively be done through Agora Voice SDK with the required runtime for Unity games. e.g Adding new hands, removing lasers, lowering speed and adjusting break sounds.
