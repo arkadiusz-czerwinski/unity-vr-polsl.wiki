@@ -2,7 +2,7 @@
 
 Note: This Page will be used to provide Documentation on the progress of Work done so far from the Last Presentation by **Facebook Oculus Group** for **Augmented and Virtual Reality System Course (AaVRS Course)**
 
-### ## **Facebook Oculus Group Members:**
+## **Facebook Oculus Group Members:**
 ## 1. Arkadiusz Pawel Czerwinski
 ## 2. Mateusz Kruk
 ## 3. Damian Kucharski
