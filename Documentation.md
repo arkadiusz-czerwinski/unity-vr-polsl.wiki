@@ -12,6 +12,205 @@ Note: This Page will be used to provide Documentation on the progress of Work do
 ## 7. Amjad Fayad
 ## 8. Haruna Ismail Oriyomi
 
+**User Manual:**
+**How to Run the Device**
+
+To run the Oculus rift, there are some steps to follow:
+Install Unity Hub
+Install the Oculus Rift Software
+Run the software, connect it to the device and configure it
+Write the code on Unity and run it on the Oculus
+
+**How it is built****
+
+**The Oculus Rift consists of a (1.) Rift Headset, (2) Oculus Touch (Left and Right), (3). Two Oculus Sensors:**
+
+**Rift Headset:**
+The rift headset has a 1280*1440 LCD @ 80 HZ. It tracks the position of itself and its controllers in 3D space using a system known as Oculus insight, which uses the 5 cameras on the HMD to track points in the environment and infrared LEDs on the controllers. It uses DisplayPort 1.2 port and one USB 3.0 port, as opposed to the HDMI, and USB 3.0 port used on the rift CV1.
+
+**Oculus Touch:**
+Oculus Touch is the motion controller system used in the Oculus Rift, Rift, and Quest virtual reality (VR) systems. Each Oculus Touch consists of a pair of controllers, with one for each hand. These controllers operate like a single gamepad, allowing Oculus Rift to provide full motion tracking of a player's hands in a VR space. The Oculus Touch controllers are traditional controllers in their own right, complete with the analog sticks, buttons, and triggers needed to play most games.
+
+**Oculus Sensor:**
+With a clear line of sight, Oculus Sensor tracks constellations of IR LEDs to translate your movements in VR. Its stand is ideal for most setups and its standard 1/4 20 mount works with most tripods. Requires Rift, sold separately. When used as a third sensor, it requires an additional USB 2.0 or higher port.
+
+**How to use it - Background Requirements**
+**Initial Setup**
+Install Oculus app on your PC
+Set up your Oculus Rift or Rift, you'll need to download the Oculus app on your PC. Before you install the Oculus app, (Ensure hard drive has at least 4GB of free disk space).
+After installation of the Oculus app on your computer, it will install on the C: drive.
+
+**To download and install the Oculus app on your computer:**
+1.Go to www.oculus.com/setup.
+2.Below Oculus Rift or Rift, click Download Software.
+3.Open the Oculus app and click Install Now.
+4.Follow the on-screen instructions to create an account and set up your Rift or Rift.
+
+**Oculus Rift (minimum requirements)**
+Component
+Recommended Specs
+Minimum Specs
+Processor
+Intel i5-4590 / AMD Ryzen 5 1500X or greater
+Intel i3-6100 / AMD Ryzen 3 1200, FX4350 or greater
+Graphics Card
+NVIDIA GTX 1060 / AMD Radeon RX 480 or greater
+NVIDIA GTX 1050 Ti / AMD Radeon RX 470 or greater
+Alternative Graphics Card
+NVIDIA GTX 970 / AMD Radeon R9 290 or greater
+NVIDIA GTX 960 4GB / AMD Radeon R9 290 or greater
+Memory
+8GB+ RAM
+8GB+ RAM
+Operating System
+Windows 10
+Windows 10
+USB Ports Rift
+3x USB 3.0 ports, plus 1x USB 2.0 port
+1x USB 3.0 port, plus 2x USB 2.0 ports
+Video Output (Rift)
+Compatible HDMI 1.3 video output
+Compatible HDMI 1.3 video output
+
+**NB:** from 1/14/2020, Oculus Rift will not support Windows 7/8.1 based on Microsoft’s announcement of ending support for Windows 7. As announced in 2018, Windows 10 is now the minimum required OS for the Rift platform to enable best performance and latest advancements, while aligning with industry standards.
+What type of connection does Oculus Rift use to connect to computers
+Oculus Rift uses USB 3.0 and DisplayPort connectors to connect computers. Under-listed are different options that can and cannot be used to connect to Oculus Rift below:
+Supported Connections
+**DisplayPort Connection:** You can connect your Oculus Rift to any DisplayPort port that is directly connected to a discrete GPU.
+Mini DisplayPort Connection: You can connect your Oculus Rift to any Mini DisplayPort port that is directly connected to a discrete GPU using the mDP → DP adapter included with your Rift.
+Unsupported Connections
+**Mini DisplayPort Connection with third party adapter:** Currently, the only mDP → DP adapter certified to work is the one provided with your Rift. If other adapters are used, we cannot guarantee functionality or performance.
+HDMI Connection with third party adapter: Currently, there are no known adapters that will work from HDMI → DP. If this changes, we’ll update this article to include any supported adapters. Until then, we don't recommend trying to use Rift with any PC or laptop that does not have a DisplayPort port or Mini DisplayPort port.
+**USB Type-C Connection with third party adapter:** Currently, we cannot make any recommendations for USB-C → DP. If this changes, we’ll update this article to include any supported adapters.
+In order to ensure basic functionality, any display port used to connect Rift needs to be directly connected to a discrete GPU.
+To Check Compatibility with Oculus Rift
+Check list of Oculus Ready Certified PCs when looking for a new Rift compatible PC and/or laptop.
+ 
+**Usage Steps:**
+Plug in your headset
+Oculus Rift uses USB 3.0 and DisplayPort connectors to connect to your computer. 
+Above had been listed supported and unsupported connections.
+Set up your headset software
+The installation guide has all gadgets and software bundled together in one download as stated above.
+Adjust headset fit and feel
+Put on your headset and make sure it fits comfortably:
+1.Adjust the velcro top strap until the Rift sits comfortably on your head.
+2.Rotate the fit wheel to adjust the tightness of the halo band.
+3.If wearing glasses, put the headset on from the front first.
+4. Endeavour to Press the depth adjustment button on the bottom of the headset to adjust the lenses in or out for more clarity and a comfortable fit over glasses.
+ 
+**How to set up Oculus Guardian?**
+Initial Setup: If setting up Guardian for the first time, the instructions in the headset will need to be duly followed.
+ 
+**Oculus Guardian Different Available Sizes:**
+Guardian lets you create boundaries in VR that appear when you get too close to the edge of your play area. When setting up Guardian, your play area will show as one of these sizes:
+Below Minimum: If your play area is below minimum, it does not meet the 3 by 3 feet (1 by 1 meter) requirement to use Guardian.
+Minimum: You have enough space for the minimum required play area, but some apps may recommend at least 6.5 by 6.5 feet for the best experience.
+Recommended play area for Room-scale experiences: This means that your play area meets or exceeds the 6.5 by 6.5 feet (2 by 2 meters) space needed to set up the Guardian System.
+Resetting Oculus Guardian
+1.Select Settings from the bottom toolbar.
+2.Select Oculus Guardian in the left menu.
+3.Click Adjust Oculus Guardian .
+4.Follow on-screen instructions to reset the Oculus Guardian.
+
+**Adjusting Oculus Guardian settings:**
+Once you set up your Guardian, you can make additional adjustments at any time from your Guardian settings-panel option in-VR. 
+**The adjustable settings  includes:**
+**Adjust guardian:** This puts you back into the guardian setup like you did when you first set up your headset.
+Set floor level: Allows you to adjust the floor level of your Guardian Boundary.
+**Boundary color:** Changes the color of your Guardian Boundary.
+**Double Tap for Passthrough:** Enables the ability to double tap the side of your headset to switch to and from passthrough mode.
+**Clear Guardian History:** Clears Guardian history for all accounts on the headset. This means if you have more than one user account on your Oculus Rift, Guardian maps and tracking data will be removed from all accounts.
+**Glanceable Boundary:** When enabled, you can look down at an angle while in-VR to quickly see where you are in your playspace.
+**Boundary Sensitivity: **Determines how granularly you want to adjust your guardian boundary alerts. There are two options:
+**Simple:** This allows for adjusting the sensitivity of all boundaries collectively with a single slider. Lower sensitivity generally means you will not be alerted until you get closer to your boundaries.
+**Advanced:** This will allow you adjust the sensitivity of your boundaries at a more granular level using the following settings:
+**Headset distance sensitivity:** Lowering your distance sensitivity means that you will not be alerted until you are closer to the edge of the guardian boundary.
+**Controller distance sensitivity:** Lowering your distance sensitivity means that you will not be alerted until you are closer to the edge of the guardian boundary.
+Headset speed sensitivity Lowering your speed sensitivity: Means one will be alerted less when making fast movements near a boundary edge.
+**Controller speed sensitivity:** Lowering your speed sensitivity means you will be alerted less when making fast movements near a boundary edge.
+**Oculus Guardian Space Sense**
+Space Sense is a safety feature that allows you to see outlines of people, pets, and other objects that cross over the boundaries of your Roomscale Guardian while you are in Virtual Reality. Space Sense can show outlines of objects up to 9 ft away, provided that they have entered into your playspace. 
+**Steps required are as follows:**
+1.Select from the universal menu bar.
+2.Scroll down the left side menu and select Experimental Features
+3.Scroll through the Experimental Features panel until you see Space Sense.
+4.Select Space Sense.
+5.Turn on Space Sense using the toggle.
+ 
+**How to set up Touch controllers for Oculus Rift**
+If setting up Oculus Touch controllers for the first time, follow the on-screen instructions during the setup process.
+To add Touch controllers from settings:
+1. Open the Oculus app on PC computer.
+2.Select Devices in the left menu.
+3. Under Rift and Touch click Pair Device and then select Pair Touch.
+4. Follow the on-screen instructions to add Touch controllers.
+ 
+**Checking the status of Oculus Rift**
+You can check the status of Oculus Rift devices already connected to in settings.
+ 
+**To check the status of all devices connected:**
+1.Open the Oculus app on the computer.
+2.Select Devices in the left menu to check the status of connected devices.
+ 
+**Reconnecting your devices**
+If you ever need to reconnect your devices, it can be added manually or a full setup will have to be run.
+ 
+**To reconnect your devices:**
+1.Open the Oculus app on your computer.
+2.Select Devices in the left menu.
+3.If you see the device that you want to reconnect, click on it and follow the onscreen instructions.
+If you don't see the device that you want to reconnect, click Add Headset.
+4.Follow the on-screen instructions to set up your devices.
+ 
+**Checking battery levels**
+Battery levels of Oculus devices and  Touch Controllers can be duly checked in Settings.
+ 
+**To check your battery levels:**
+1.Open the Oculus app on your computer.
+2.Select Devices in the left menu and then look for the battery level below each Touch controllers.
+ 
+ 
+**How to adjust the InterPupillary Distance for Oculus Rift**
+**It is possible to adjust the IPD for Oculus Rift in the Devices tab of the Oculus app on the computer. 
+To do this:**
+1.Open the Oculus app on the Computer.
+2.Click Devices on the left side of the app.
+3.Click Oculus Rift and Touch.
+4.Scroll down to IPD and use the (+) and (-) buttons to set best-fit IPD to the desired measurement.
+5.Click OK.
+ 
+**How to use and wear glasses with my Oculus Rift**
+ 
+Before wearing an Oculus Rift headset with glasses, check to make sure the width and height of your frames are the following sizes: Width: 142mm or less. Height: 50mm or less
+ 
+**To wear a headset with glasses:**
+1.Put the headset on from the front first.
+2.Loosen the velcro top strap until the Rift sits comfortably on your head.
+3.Rotate the fit wheel to adjust the tightness of the halo band.
+4.Press the depth adjustment button on the bottom of the headset to adjust the lenses in or out for more clarity and a comfortable fit over glasses.
+ 
+**To take off headset with glasses:**
+1.Loosen the headset using the fit wheel and then the top strap.
+2.With both hands, pull the headset forward and then take it off.
+ 
+NB If your glasses do not fit in the headset or the lens of your glasses touches the Oculus Rift lens, it is recommended to take off the glasses while using the Oculus Rift.
+ 
+**How to adjust room lighting preferences for Oculus Rift**
+If there is an issue with tracking, you can adjust the frequency of room lighting in the Oculus app on the computer. 
+**To do this:**
+1.Open the Oculus app on the computer.
+2.Click Devices on the left side of the app.
+3.Click Rift and Touch.
+4.Scroll down to Room Lighting Frequency.
+5.Choose the option that matches the frequency of the bulbs used in the room where you use the Oculus Rift. If not sure what the room lighting frequency is, use or choose Auto (60hz).
+ 
+**Changing Oculus Rift headphones to personal Headphones**
+To use personal headphones with the Oculus Rift is possible, plug the headphones into the audio jack located on the left side of the Oculus Rift headset.
+ 
+Use Case: **Oculus can be used to show its Exemplary Application to real-life**
+
+
 
 **This Document will provide details relating to the Game development carried out in a procedural and step wise manner.**
 
